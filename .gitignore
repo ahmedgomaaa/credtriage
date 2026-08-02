@@ -1,0 +1,17 @@
+# Never commit loot. This tool's whole output directory is credential material.
+triage_out/
+*.potfile
+hashcat.potfile
+
+# dumps and wordlists
+*.dmp
+*.ntds
+hashes
+nt.txt
+*_hashes
+*_hashes.txt
+rockyou.txt
+
+# python
+__pycache__/
+*.pyc
